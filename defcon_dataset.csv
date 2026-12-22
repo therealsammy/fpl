@@ -5,6 +5,7 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 4,Gabriel,ARS,10,DEF,10.0,3,True,HUL,90
 4,Gabriel,ARS,11,DEF,6.0,3,False,NEW,90
 4,Gabriel,ARS,15,DEF,5.0,3,True,BOU,90
+4,Gabriel,ARS,16,DEF,9.0,2,True,MUN,90
 5,J.Timber,ARS,9,DEF,8.0,4,False,LIV,90
 5,J.Timber,ARS,10,DEF,2.0,3,True,HUL,90
 5,J.Timber,ARS,11,DEF,2.0,3,False,NEW,90
@@ -17,9 +18,11 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 8,Calafiori,ARS,10,DEF,7.941,3,True,HUL,68
 8,Calafiori,ARS,11,DEF,4.0,3,False,NEW,90
 8,Calafiori,ARS,15,DEF,6.429,3,True,BOU,70
+9,Hincapie,ARS,16,DEF,7.0,2,True,MUN,90
 10,White,ARS,3,DEF,6.0,3,True,CHE,90
 10,White,ARS,6,DEF,5.806,3,True,LEE,62
 10,White,ARS,15,DEF,6.0,3,True,BOU,90
+10,White,ARS,16,DEF,4.865,2,True,MUN,74
 12,Saka,ARS,3,MID,4.045,3,True,CHE,89
 12,Saka,ARS,6,MID,8.0,3,True,LEE,90
 13,Rice,ARS,3,MID,6.0,3,True,CHE,90
@@ -28,6 +31,7 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 13,Rice,ARS,10,MID,7.258,3,True,HUL,62
 13,Rice,ARS,11,MID,12.0,3,False,NEW,90
 13,Rice,ARS,15,MID,11.0,3,True,BOU,90
+13,Rice,ARS,16,MID,12.0,2,True,MUN,90
 14,Eze,ARS,11,MID,5.217,3,False,NEW,69
 15,Ødegaard,ARS,3,MID,3.553,3,True,CHE,76
 15,Ødegaard,ARS,6,MID,6.067,3,True,LEE,89
@@ -35,37 +39,44 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 15,Ødegaard,ARS,10,MID,2.0,3,True,HUL,90
 15,Ødegaard,ARS,11,MID,4.0,3,False,NEW,90
 15,Ødegaard,ARS,15,MID,6.0,3,True,BOU,90
+15,Ødegaard,ARS,16,MID,2.195,2,True,MUN,82
 16,Madueke,ARS,6,MID,5.0,3,True,LEE,90
 16,Madueke,ARS,9,MID,8.0,4,False,LIV,90
 16,Madueke,ARS,10,MID,5.0,3,True,HUL,90
 16,Madueke,ARS,11,MID,9.0,3,False,NEW,90
 16,Madueke,ARS,15,MID,1.268,3,True,BOU,71
+16,Madueke,ARS,16,MID,3.649,2,True,MUN,74
 26,Havertz,ARS,3,FWD,1.169,3,True,CHE,77
 26,Havertz,ARS,6,FWD,0.0,3,True,LEE,62
 26,Havertz,ARS,9,FWD,8.675,4,False,LIV,83
 26,Havertz,ARS,10,FWD,0.0,3,True,HUL,62
 26,Havertz,ARS,11,FWD,6.0,3,False,NEW,90
 26,Havertz,ARS,15,FWD,3.333,3,True,BOU,81
+26,Havertz,ARS,16,FWD,4.0,2,True,MUN,90
 31,Konsa,ARS,3,DEF,10.0,3,True,CHE,90
 31,Konsa,ARS,6,DEF,10.0,3,True,LEE,90
 31,Konsa,ARS,9,DEF,15.0,4,False,LIV,90
 31,Konsa,ARS,10,DEF,11.0,3,True,HUL,90
 31,Konsa,ARS,11,DEF,7.0,3,False,NEW,90
+31,Konsa,ARS,16,DEF,4.0,2,True,MUN,90
 32,Cash,AVL,3,DEF,1.071,3,False,HUL,84
 32,Cash,AVL,6,DEF,8.0,3,True,BRE,90
 32,Cash,AVL,9,DEF,5.0,2,True,FUL,90
 32,Cash,AVL,15,DEF,5.455,2,False,COV,33
+32,Cash,AVL,16,DEF,7.013,4,False,CHE,77
 33,Mings,AVL,3,DEF,5.0,3,False,HUL,90
 33,Mings,AVL,6,DEF,8.0,3,True,BRE,90
 33,Mings,AVL,15,DEF,10.946,2,False,COV,74
 34,Pau,AVL,9,DEF,6.0,2,True,FUL,90
 34,Pau,AVL,10,DEF,12.0,3,False,MUN,90
 34,Pau,AVL,11,DEF,6.0,2,True,SUN,90
+34,Pau,AVL,16,DEF,12.0,4,False,CHE,90
 36,Maatsen,AVL,3,DEF,3.649,3,False,HUL,74
 36,Maatsen,AVL,9,DEF,6.0,2,True,FUL,90
 36,Maatsen,AVL,10,DEF,6.0,3,False,MUN,90
 36,Maatsen,AVL,11,DEF,1.0,2,True,SUN,90
 36,Maatsen,AVL,15,DEF,12.0,2,False,COV,90
+36,Maatsen,AVL,16,DEF,11.0,4,False,CHE,90
 37,Lindelöf,AVL,3,DEF,4.0,3,False,HUL,90
 37,Lindelöf,AVL,6,DEF,14.0,3,True,BRE,90
 37,Lindelöf,AVL,9,DEF,4.0,2,True,FUL,90
@@ -77,6 +88,7 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 40,Rogers,CHE,10,MID,8.0,3,False,SUN,90
 40,Rogers,CHE,11,MID,6.0,3,True,LEE,90
 40,Rogers,CHE,15,MID,10.0,5,False,MCI,90
+40,Rogers,CHE,16,MID,3.0,3,True,AVL,90
 41,Buendía,AVL,3,MID,2.432,3,False,HUL,74
 41,Buendía,AVL,6,MID,14.286,3,True,BRE,63
 41,Buendía,AVL,11,MID,9.153,2,True,SUN,59
@@ -92,6 +104,7 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 45,McGinn,AVL,10,MID,6.429,3,False,MUN,70
 45,McGinn,AVL,11,MID,18.0,2,True,SUN,30
 45,McGinn,AVL,15,MID,9.0,2,False,COV,90
+45,McGinn,AVL,16,MID,6.207,4,False,CHE,87
 46,Barkley,AVL,3,MID,6.0,3,False,HUL,90
 47,Kamara,AVL,3,MID,10.0,3,False,HUL,90
 47,Kamara,AVL,6,MID,13.0,3,True,BRE,90
@@ -99,35 +112,42 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 47,Kamara,AVL,10,MID,14.0,3,False,MUN,90
 47,Kamara,AVL,11,MID,8.0,2,True,SUN,90
 47,Kamara,AVL,15,MID,14.0,2,False,COV,90
+47,Kamara,AVL,16,MID,9.0,4,False,CHE,90
 51,George Hemmings,AVL,3,MID,8.514,3,False,HUL,74
 52,Alysson,AVL,9,MID,4.154,2,True,FUL,65
 52,Alysson,AVL,10,MID,9.0,3,False,MUN,70
 52,Alysson,AVL,11,MID,4.0,2,True,SUN,90
+52,Alysson,AVL,16,MID,2.5,4,False,CHE,72
 53,Manzambi,AVL,6,MID,4.235,3,True,BRE,85
 53,Manzambi,AVL,9,MID,8.308,2,True,FUL,65
 53,Manzambi,AVL,10,MID,10.519,3,False,MUN,77
 53,Manzambi,AVL,11,MID,7.627,2,True,SUN,59
 53,Manzambi,AVL,15,MID,19.636,2,False,COV,55
+53,Manzambi,AVL,16,MID,9.351,4,False,CHE,77
 54,Gomes,AVL,6,MID,3.176,3,True,BRE,85
 54,Gomes,AVL,15,MID,9.759,2,False,COV,83
+54,Gomes,AVL,16,MID,15.0,4,False,CHE,54
 60,Hill,BOU,3,DEF,6.0,3,False,NEW,90
 60,Hill,BOU,6,DEF,11.0,4,False,CHE,90
 60,Hill,BOU,9,DEF,9.0,3,True,LEE,90
 60,Hill,BOU,10,DEF,14.0,2,False,IPS,90
 60,Hill,BOU,11,DEF,14.0,2,True,NFO,90
 60,Hill,BOU,15,DEF,14.0,5,False,ARS,90
+60,Hill,BOU,16,DEF,4.0,2,True,COV,90
 61,Truffert,BOU,3,DEF,6.0,3,False,NEW,90
 61,Truffert,BOU,6,DEF,8.675,4,False,CHE,83
 61,Truffert,BOU,9,DEF,6.0,3,True,LEE,90
 61,Truffert,BOU,10,DEF,6.0,2,False,IPS,90
 61,Truffert,BOU,11,DEF,8.0,2,True,NFO,90
 61,Truffert,BOU,15,DEF,9.0,5,False,ARS,90
+61,Truffert,BOU,16,DEF,6.0,2,True,COV,90
 64,Smith,BOU,3,DEF,4.0,3,False,NEW,90
 64,Smith,BOU,6,DEF,2.535,4,False,CHE,71
 64,Smith,BOU,9,DEF,5.172,3,True,LEE,87
 64,Smith,BOU,10,DEF,2.308,2,False,IPS,78
 64,Smith,BOU,11,DEF,3.14,2,True,NFO,86
 64,Smith,BOU,15,DEF,2.857,5,False,ARS,63
+64,Smith,BOU,16,DEF,1.385,2,True,COV,65
 67,Rayan,BOU,3,MID,2.045,3,False,NEW,88
 67,Rayan,BOU,6,MID,3.0,4,False,CHE,90
 67,Rayan,BOU,9,MID,8.276,3,True,LEE,87
@@ -140,13 +160,17 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 68,Tavernier,BOU,10,MID,12.0,2,False,IPS,90
 68,Tavernier,BOU,11,MID,7.0,2,True,NFO,90
 68,Tavernier,BOU,15,MID,7.606,5,False,ARS,71
+68,Tavernier,BOU,16,MID,4.5,2,True,COV,80
 69,Scott,BOU,3,MID,11.0,3,False,NEW,90
 69,Scott,BOU,15,MID,11.0,5,False,ARS,90
+69,Scott,BOU,16,MID,11.25,2,True,COV,56
 70,Kluivert,BOU,3,MID,4.8,3,False,NEW,75
 70,Kluivert,BOU,9,MID,6.716,3,True,LEE,67
 70,Kluivert,BOU,10,MID,1.343,2,False,IPS,67
 70,Kluivert,BOU,11,MID,1.324,2,True,NFO,68
 70,Kluivert,BOU,15,MID,2.857,5,False,ARS,63
+70,Kluivert,BOU,16,MID,4.0,2,True,COV,90
+71,Cook,BOU,16,MID,2.727,2,True,COV,33
 72,Gannon-Doak,BOU,6,MID,10.0,4,False,CHE,45
 73,Adams,BOU,3,MID,14.4,3,False,NEW,75
 73,Adams,BOU,6,MID,6.0,4,False,CHE,90
@@ -154,39 +178,46 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 73,Adams,BOU,10,MID,15.0,2,False,IPS,90
 73,Adams,BOU,11,MID,14.559,2,True,NFO,68
 73,Adams,BOU,15,MID,12.0,5,False,ARS,90
+73,Adams,BOU,16,MID,17.0,2,True,COV,90
 74,Brooks,BOU,6,MID,6.0,4,False,CHE,45
 75,Christie,BOU,6,MID,16.25,4,False,CHE,72
 75,Christie,BOU,9,MID,20.149,3,True,LEE,67
 75,Christie,BOU,10,MID,8.182,2,False,IPS,66
 75,Christie,BOU,11,MID,5.294,2,True,NFO,68
+77,Adli,BOU,16,MID,5.625,2,True,COV,64
 79,Evanilson,BOU,3,FWD,7.0,3,False,NEW,90
 79,Evanilson,BOU,6,FWD,8.0,4,False,CHE,90
 79,Evanilson,BOU,9,FWD,7.2,3,True,LEE,75
 79,Evanilson,BOU,10,FWD,9.643,2,False,IPS,84
 79,Evanilson,BOU,11,FWD,2.0,2,True,NFO,90
 79,Evanilson,BOU,15,FWD,3.803,5,False,ARS,71
+79,Evanilson,BOU,16,FWD,5.625,2,True,COV,64
 84,Collins,BRE,10,DEF,12.0,4,False,BHA,45
 85,Van den Berg,BRE,9,DEF,12.0,2,True,NFO,90
 85,Van den Berg,BRE,10,DEF,10.588,4,False,BHA,68
 85,Van den Berg,BRE,11,DEF,5.0,3,True,EVE,90
 85,Van den Berg,BRE,15,DEF,12.0,2,False,FUL,90
+85,Van den Berg,BRE,16,DEF,5.0,3,True,NEW,90
 86,Lewis-Potter,BRE,3,MID,6.0,2,True,SUN,90
 86,Lewis-Potter,BRE,6,MID,6.818,3,False,AVL,66
 86,Lewis-Potter,BRE,9,MID,10.0,2,True,NFO,90
 86,Lewis-Potter,BRE,10,MID,10.862,4,False,BHA,58
 86,Lewis-Potter,BRE,11,MID,6.164,3,True,EVE,73
 86,Lewis-Potter,BRE,15,MID,9.6,2,False,FUL,75
+86,Lewis-Potter,BRE,16,MID,5.806,3,True,NEW,62
 87,Ajer,BRE,3,DEF,5.0,2,True,SUN,90
 87,Ajer,BRE,6,DEF,9.0,3,False,AVL,90
 87,Ajer,BRE,9,DEF,14.0,2,True,NFO,90
 87,Ajer,BRE,10,DEF,10.0,4,False,BHA,90
 87,Ajer,BRE,11,DEF,2.0,3,True,EVE,90
+87,Ajer,BRE,16,DEF,12.0,3,True,NEW,90
 88,Kayode,BRE,3,DEF,10.0,2,True,SUN,45
 88,Kayode,BRE,6,DEF,5.0,3,False,AVL,90
 88,Kayode,BRE,9,DEF,6.0,2,True,NFO,90
 88,Kayode,BRE,10,DEF,6.0,4,False,BHA,90
 88,Kayode,BRE,11,DEF,2.0,3,True,EVE,90
 88,Kayode,BRE,15,DEF,3.0,2,False,FUL,90
+88,Kayode,BRE,16,DEF,7.0,3,True,NEW,90
 90,Hickey,BRE,3,DEF,10.0,2,True,SUN,45
 90,Hickey,BRE,6,DEF,10.0,3,False,AVL,45
 90,Hickey,BRE,10,DEF,6.0,4,False,BHA,45
@@ -196,6 +227,7 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 91,Pinnock,COV,10,DEF,10.0,3,False,EVE,90
 91,Pinnock,COV,11,DEF,13.0,2,True,CRY,90
 91,Pinnock,COV,15,DEF,8.0,3,True,AVL,90
+91,Pinnock,COV,16,DEF,14.0,3,False,BOU,90
 93,Schuster,BRE,3,DEF,12.329,2,True,SUN,73
 93,Schuster,BRE,6,DEF,12.0,3,False,AVL,45
 94,Schade,BRE,3,MID,5.0,2,True,SUN,90
@@ -207,9 +239,11 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 95,O.Dango,BRE,10,MID,12.0,4,False,BHA,45
 95,O.Dango,BRE,11,MID,4.154,3,True,EVE,65
 95,O.Dango,BRE,15,MID,7.5,2,False,FUL,60
+95,O.Dango,BRE,16,MID,8.71,3,True,NEW,62
 96,Damsgaard,BRE,3,MID,4.235,2,True,SUN,85
 96,Damsgaard,BRE,11,MID,8.0,3,True,EVE,90
 96,Damsgaard,BRE,15,MID,10.465,2,False,FUL,86
+96,Damsgaard,BRE,16,MID,11.25,3,True,NEW,32
 97,Jensen,BRE,9,MID,11.803,2,True,NFO,61
 97,Jensen,BRE,10,MID,8.71,4,False,BHA,31
 97,Jensen,BRE,15,MID,10.0,2,False,FUL,45
@@ -219,6 +253,7 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 98,Janelt,BRE,10,MID,7.0,4,False,BHA,90
 98,Janelt,BRE,11,MID,6.667,3,True,EVE,81
 98,Janelt,BRE,15,MID,7.0,2,False,FUL,90
+98,Janelt,BRE,16,MID,8.0,3,True,NEW,90
 101,Henderson,CHE,6,MID,8.0,3,True,BOU,90
 101,Henderson,CHE,10,MID,2.093,3,False,SUN,86
 101,Henderson,CHE,11,MID,6.618,3,True,LEE,68
@@ -228,35 +263,42 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 102,Yarmoliuk,BRE,11,MID,13.562,3,True,EVE,73
 102,Yarmoliuk,BRE,15,MID,8.0,2,False,FUL,45
 104,Onyeka,COV,3,MID,4.355,5,False,MCI,62
+104,Onyeka,COV,16,MID,12.0,3,False,BOU,45
 105,Anthony,BRE,3,MID,8.0,2,True,SUN,45
 105,Anthony,BRE,6,MID,7.5,3,False,AVL,84
 105,Anthony,BRE,11,MID,3.375,3,True,EVE,80
 105,Anthony,BRE,15,MID,10.0,2,False,FUL,90
+105,Anthony,BRE,16,MID,8.0,3,True,NEW,90
 106,Thiago,BRE,3,FWD,6.0,2,True,SUN,90
 106,Thiago,BRE,6,FWD,7.0,3,False,AVL,90
 106,Thiago,BRE,9,FWD,7.0,2,True,NFO,90
 106,Thiago,BRE,15,FWD,6.0,2,False,FUL,90
+106,Thiago,BRE,16,FWD,4.5,3,True,NEW,80
 108,Wilson,BRE,11,FWD,3.0,3,True,EVE,90
 112,Van Hecke,TOT,3,DEF,4.0,3,False,NFO,90
 112,Van Hecke,TOT,6,DEF,11.0,3,False,MUN,90
 112,Van Hecke,TOT,9,DEF,2.0,2,True,CRY,90
 112,Van Hecke,TOT,10,DEF,10.0,4,False,LEE,90
 112,Van Hecke,TOT,11,DEF,3.0,2,True,IPS,90
+112,Van Hecke,TOT,16,DEF,12.0,4,False,LIV,90
 113,F.Kadıoğlu,BHA,3,DEF,5.844,3,True,LEE,77
 113,F.Kadıoğlu,BHA,6,DEF,12.0,3,False,SUN,90
 113,F.Kadıoğlu,BHA,15,DEF,6.835,3,True,EVE,79
+113,F.Kadıoğlu,BHA,16,DEF,2.093,2,True,IPS,86
 114,Boscagli,BHA,3,DEF,4.0,3,True,LEE,90
 114,Boscagli,BHA,6,DEF,5.373,3,False,SUN,67
 114,Boscagli,BHA,9,DEF,7.143,5,False,MCI,63
 114,Boscagli,BHA,10,DEF,7.0,3,True,BRE,90
 114,Boscagli,BHA,11,DEF,6.818,3,False,HUL,66
 114,Boscagli,BHA,15,DEF,6.75,3,True,EVE,80
+114,Boscagli,BHA,16,DEF,7.0,2,True,IPS,90
 115,De Cuyper,BHA,3,DEF,2.368,3,True,LEE,76
 115,De Cuyper,BHA,6,DEF,4.03,3,False,SUN,67
 115,De Cuyper,BHA,9,DEF,3.803,5,False,MCI,71
 115,De Cuyper,BHA,10,DEF,2.222,3,True,BRE,81
 115,De Cuyper,BHA,11,DEF,3.0,3,False,HUL,90
 115,De Cuyper,BHA,15,DEF,4.0,3,True,EVE,90
+115,De Cuyper,BHA,16,DEF,3.14,2,True,IPS,86
 116,Dunk,BHA,3,DEF,12.0,3,True,LEE,90
 116,Dunk,BHA,6,DEF,15.0,3,False,SUN,30
 116,Dunk,BHA,9,DEF,5.0,5,False,MCI,90
@@ -266,12 +308,14 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 119,Costinha,BHA,10,DEF,3.0,3,True,BRE,90
 119,Costinha,BHA,11,DEF,8.182,3,False,HUL,88
 123,Hinshelwood,BHA,15,MID,2.5,3,True,EVE,72
+123,Hinshelwood,BHA,16,MID,2.466,2,True,IPS,73
 124,Groß,BHA,3,MID,4.0,3,True,LEE,90
 124,Groß,BHA,6,MID,10.0,3,False,SUN,90
 124,Groß,BHA,9,MID,10.0,5,False,MCI,90
 124,Groß,BHA,10,MID,3.0,3,True,BRE,90
 124,Groß,BHA,11,MID,12.0,3,False,HUL,90
 124,Groß,BHA,15,MID,6.0,3,True,EVE,90
+124,Groß,BHA,16,MID,2.0,2,True,IPS,90
 125,Georginio,BHA,11,FWD,8.182,3,False,HUL,66
 127,Gomez,BHA,3,MID,9.0,3,True,LEE,90
 127,Gomez,BHA,6,MID,19.655,3,False,SUN,87
@@ -279,6 +323,7 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 127,Gomez,BHA,10,MID,5.0,3,True,BRE,90
 127,Gomez,BHA,11,MID,9.114,3,False,HUL,79
 127,Gomez,BHA,15,MID,17.0,3,True,EVE,90
+127,Gomez,BHA,16,MID,9.114,2,True,IPS,79
 129,Ayari,BHA,3,MID,3.0,3,True,LEE,90
 129,Ayari,BHA,6,MID,2.069,3,False,SUN,87
 129,Ayari,BHA,9,MID,8.0,5,False,MCI,90
@@ -289,13 +334,16 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 131,Baleba,MUN,6,MID,34.839,3,True,TOT,31
 131,Baleba,MUN,9,MID,7.895,4,False,CHE,57
 136,Welbeck,CHE,15,FWD,4.615,5,False,MCI,39
+136,Welbeck,CHE,16,FWD,0.0,3,True,AVL,90
 138,Kostoulas,BHA,3,FWD,8.0,3,True,LEE,90
 138,Kostoulas,BHA,6,FWD,10.678,3,False,SUN,59
 138,Kostoulas,BHA,9,FWD,7.606,5,False,MCI,71
 138,Kostoulas,BHA,10,FWD,4.444,3,True,BRE,81
 138,Kostoulas,BHA,15,FWD,5.0,3,True,EVE,72
+138,Kostoulas,BHA,16,FWD,6.835,2,True,IPS,79
 142,James,CHE,3,DEF,3.0,5,False,ARS,90
 144,Gusto,CHE,3,DEF,6.0,5,False,ARS,30
+144,Gusto,CHE,16,DEF,8.852,3,True,AVL,61
 145,Fofana,CHE,3,DEF,17.0,5,False,ARS,90
 145,Fofana,CHE,9,DEF,8.0,2,True,MUN,90
 145,Fofana,CHE,10,DEF,8.0,3,False,SUN,90
@@ -307,11 +355,13 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 149,Colwill,CHE,10,DEF,4.0,3,False,SUN,45
 149,Colwill,CHE,11,DEF,7.0,3,True,LEE,90
 149,Colwill,CHE,15,DEF,5.0,5,False,MCI,90
+149,Colwill,CHE,16,DEF,2.0,3,True,AVL,90
 151,Acheampong,CHE,3,DEF,1.0,5,False,ARS,90
 151,Acheampong,CHE,6,DEF,6.0,3,True,BOU,90
 151,Acheampong,CHE,9,DEF,7.0,2,True,MUN,90
 151,Acheampong,CHE,11,DEF,7.5,3,True,LEE,72
 151,Acheampong,CHE,15,DEF,12.0,5,False,MCI,90
+151,Acheampong,CHE,16,DEF,7.0,3,True,AVL,90
 152,Palestra,CHE,9,DEF,3.699,2,True,MUN,73
 152,Palestra,CHE,10,DEF,5.902,3,False,SUN,61
 152,Palestra,CHE,15,DEF,10.8,5,False,MCI,75
@@ -320,6 +370,7 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 153,Disasi,CRY,10,DEF,13.0,4,True,LIV,90
 153,Disasi,CRY,11,DEF,8.0,2,False,COV,90
 153,Disasi,CRY,15,DEF,17.0,2,True,MUN,90
+153,Disasi,CRY,16,DEF,14.0,3,False,SUN,90
 154,Palmer,CHE,3,MID,3.0,5,False,ARS,90
 154,Palmer,CHE,6,MID,10.345,3,True,BOU,87
 154,Palmer,CHE,9,MID,11.0,2,True,MUN,90
@@ -331,25 +382,31 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 155,Enzo,MCI,9,MID,4.286,4,True,BHA,63
 155,Enzo,MCI,10,MID,4.675,3,False,NFO,77
 155,Enzo,MCI,15,MID,15.0,3,True,CHE,90
+155,Enzo,MCI,16,MID,5.844,3,True,HUL,77
 156,Neto,CHE,3,MID,7.875,5,False,ARS,80
 156,Neto,CHE,6,MID,6.585,3,True,BOU,82
 156,Neto,CHE,9,MID,2.093,2,True,MUN,86
 156,Neto,CHE,10,MID,2.951,3,False,SUN,61
 156,Neto,CHE,15,MID,7.0,5,False,MCI,90
+156,Neto,CHE,16,MID,4.0,3,True,AVL,90
 157,Estêvão,CHE,9,MID,7.326,2,True,MUN,86
 157,Estêvão,CHE,10,MID,8.0,3,False,SUN,45
 157,Estêvão,CHE,11,MID,10.0,3,True,LEE,63
+157,Estêvão,CHE,16,MID,6.0,3,True,AVL,90
 159,Caicedo,CHE,6,MID,13.944,3,True,BOU,71
 159,Caicedo,CHE,9,MID,4.186,2,True,MUN,86
 159,Caicedo,CHE,10,MID,13.0,3,False,SUN,90
 159,Caicedo,CHE,15,MID,13.2,5,False,MCI,75
+159,Caicedo,CHE,16,MID,14.0,3,True,AVL,90
 161,Lavia,CHE,3,MID,9.153,5,False,ARS,59
 161,Lavia,CHE,9,MID,23.0,2,True,MUN,90
 161,Lavia,CHE,10,MID,10.0,3,False,SUN,90
 161,Lavia,CHE,11,MID,11.0,3,True,LEE,90
 161,Lavia,CHE,15,MID,14.0,5,False,MCI,90
+161,Lavia,CHE,16,MID,7.377,3,True,AVL,61
 162,Andrey Santos,MUN,9,MID,12.462,4,False,CHE,65
 162,Andrey Santos,MUN,15,MID,7.606,2,False,CRY,71
+162,Andrey Santos,MUN,16,MID,1.385,5,False,ARS,65
 165,João Pedro,CHE,3,FWD,1.0,5,False,ARS,90
 165,João Pedro,CHE,6,FWD,6.338,3,True,BOU,71
 166,N.Jackson,AVL,3,FWD,2.143,3,False,HUL,84
@@ -358,35 +415,41 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 166,N.Jackson,AVL,10,FWD,2.118,3,False,MUN,85
 166,N.Jackson,AVL,11,FWD,0.0,2,True,SUN,72
 166,N.Jackson,AVL,15,FWD,1.0,2,False,COV,90
+166,N.Jackson,AVL,16,FWD,5.172,4,False,CHE,87
 167,Delap,NFO,3,FWD,6.164,3,True,TOT,73
 167,Delap,NFO,6,FWD,0.0,2,False,CRY,71
 167,Delap,NFO,9,FWD,4.219,4,False,BRE,64
 167,Delap,NFO,10,FWD,3.14,4,True,MCI,86
 167,Delap,NFO,11,FWD,1.0,3,False,BOU,90
 167,Delap,NFO,15,FWD,0.0,3,False,SUN,83
+167,Delap,NFO,16,FWD,2.687,3,True,EVE,67
 170,Emegha,CHE,11,FWD,0.0,3,True,LEE,63
 173,Thomas,COV,3,DEF,12.0,5,False,MCI,90
 173,Thomas,COV,6,DEF,22.0,3,True,NEW,90
 173,Thomas,COV,11,DEF,14.0,2,True,CRY,90
 173,Thomas,COV,15,DEF,13.0,3,True,AVL,90
+173,Thomas,COV,16,DEF,19.0,3,False,BOU,90
 175,van Ewijk,COV,3,DEF,11.0,5,False,MCI,90
 175,van Ewijk,COV,6,DEF,14.0,3,True,NEW,90
 175,van Ewijk,COV,9,DEF,10.0,2,True,SUN,90
 175,van Ewijk,COV,10,DEF,8.0,3,False,EVE,90
 175,van Ewijk,COV,11,DEF,7.0,2,True,CRY,90
 175,van Ewijk,COV,15,DEF,4.0,3,True,AVL,90
+175,van Ewijk,COV,16,DEF,5.0,3,False,BOU,90
 176,Dasilva,COV,3,DEF,7.5,5,False,MCI,84
 176,Dasilva,COV,6,DEF,3.0,3,True,NEW,90
 176,Dasilva,COV,9,DEF,4.0,2,True,SUN,90
 176,Dasilva,COV,10,DEF,8.0,3,False,EVE,90
 176,Dasilva,COV,15,DEF,2.812,3,True,AVL,64
 182,Amenda,COV,3,DEF,3.0,5,False,MCI,90
+182,Amenda,COV,16,DEF,5.625,3,False,BOU,64
 183,Rudoni,COV,3,MID,7.258,5,False,MCI,62
 183,Rudoni,COV,6,MID,2.195,3,True,NEW,82
 183,Rudoni,COV,9,MID,11.0,2,True,SUN,90
 183,Rudoni,COV,10,MID,8.471,3,False,EVE,85
 183,Rudoni,COV,11,MID,4.0,2,True,CRY,90
 183,Rudoni,COV,15,MID,6.0,3,True,AVL,90
+183,Rudoni,COV,16,MID,5.714,3,False,BOU,63
 184,Grimes,COV,3,MID,8.0,5,False,MCI,90
 184,Grimes,COV,6,MID,5.488,3,True,NEW,82
 184,Grimes,COV,11,MID,9.0,2,True,CRY,70
@@ -400,8 +463,10 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 188,Torp,COV,10,MID,13.765,3,False,EVE,85
 188,Torp,COV,11,MID,6.429,2,True,CRY,70
 188,Torp,COV,15,MID,15.0,3,True,AVL,72
+188,Torp,COV,16,MID,13.5,3,False,BOU,80
 194,Thomas-Asante,COV,6,FWD,8.0,3,True,NEW,90
 194,Thomas-Asante,COV,15,FWD,0.0,3,True,AVL,72
+194,Thomas-Asante,COV,16,FWD,2.0,3,False,BOU,90
 200,Lacroix,CHE,3,DEF,11.0,5,False,ARS,90
 200,Lacroix,CHE,6,DEF,8.0,3,True,BOU,90
 201,Muñoz,NFO,3,DEF,2.903,3,True,TOT,31
@@ -410,12 +475,14 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 201,Muñoz,NFO,10,DEF,11.25,4,True,MCI,64
 201,Muñoz,NFO,11,DEF,3.333,3,False,BOU,81
 201,Muñoz,NFO,15,DEF,3.0,3,False,SUN,90
+201,Muñoz,NFO,16,DEF,12.0,3,True,EVE,90
 202,Richards,CRY,3,DEF,9.0,2,False,FUL,90
 202,Richards,CRY,6,DEF,10.0,2,True,NFO,90
 202,Richards,CRY,9,DEF,15.0,3,False,TOT,90
 202,Richards,CRY,10,DEF,6.0,4,True,LIV,90
 202,Richards,CRY,11,DEF,12.0,2,False,COV,90
 202,Richards,CRY,15,DEF,8.0,2,True,MUN,90
+202,Richards,CRY,16,DEF,14.0,3,False,SUN,90
 203,Canvot,CRY,3,DEF,9.0,2,False,FUL,90
 203,Canvot,CRY,6,DEF,10.0,2,True,NFO,90
 203,Canvot,CRY,9,DEF,14.0,3,False,TOT,90
@@ -428,6 +495,7 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 207,Mingueza,CRY,9,DEF,7.627,3,False,TOT,59
 207,Mingueza,CRY,10,DEF,5.233,4,True,LIV,86
 207,Mingueza,CRY,15,DEF,3.803,2,True,MUN,71
+207,Mingueza,CRY,16,DEF,12.0,3,False,SUN,90
 209,Johnson,EVE,3,MID,11.077,2,True,MUN,65
 209,Johnson,EVE,6,MID,6.923,3,False,HUL,65
 210,Wharton,CRY,3,MID,8.0,2,False,FUL,90
@@ -436,25 +504,30 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 210,Wharton,CRY,10,MID,6.0,4,True,LIV,90
 210,Wharton,CRY,11,MID,8.0,2,False,COV,90
 210,Wharton,CRY,15,MID,8.0,2,True,MUN,90
+210,Wharton,CRY,16,MID,12.0,3,False,SUN,90
 211,Yeremy,CRY,3,MID,5.114,2,False,FUL,88
 211,Yeremy,CRY,6,MID,7.683,2,True,NFO,82
 211,Yeremy,CRY,9,MID,10.678,3,False,TOT,59
 211,Yeremy,CRY,10,MID,5.233,4,True,LIV,86
 211,Yeremy,CRY,11,MID,10.385,2,False,COV,78
 211,Yeremy,CRY,15,MID,12.706,2,True,MUN,85
+211,Yeremy,CRY,16,MID,4.557,3,False,SUN,79
 213,Lerma,CRY,6,MID,15.211,2,True,NFO,71
 213,Lerma,CRY,10,MID,13.0,4,True,LIV,90
+213,Lerma,CRY,16,MID,18.0,3,False,SUN,90
 214,Kamada,CRY,3,MID,4.091,2,False,FUL,88
 214,Kamada,CRY,6,MID,9.101,2,True,NFO,89
 214,Kamada,CRY,9,MID,10.345,3,False,TOT,87
 214,Kamada,CRY,10,MID,5.0,4,True,LIV,90
 214,Kamada,CRY,11,MID,7.0,2,False,COV,90
 214,Kamada,CRY,15,MID,15.0,2,True,MUN,90
+214,Kamada,CRY,16,MID,12.0,3,False,SUN,90
 222,Strand Larsen,CRY,3,FWD,8.0,2,False,FUL,45
 222,Strand Larsen,CRY,6,FWD,7.683,2,True,NFO,82
 222,Strand Larsen,CRY,10,FWD,5.07,4,True,LIV,71
 222,Strand Larsen,CRY,11,FWD,1.154,2,False,COV,78
 223,Mateta,CRY,15,FWD,5.0,2,True,MUN,90
+223,Mateta,CRY,16,FWD,5.0,3,False,SUN,90
 224,Nketiah,CRY,3,FWD,4.0,2,False,FUL,45
 224,Nketiah,CRY,9,FWD,6.0,3,False,TOT,30
 229,Tarkowski,EVE,3,DEF,12.0,2,True,MUN,90
@@ -463,100 +536,122 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 229,Tarkowski,EVE,10,DEF,4.0,2,True,COV,90
 229,Tarkowski,EVE,11,DEF,11.538,4,False,BRE,39
 229,Tarkowski,EVE,15,DEF,19.0,4,False,BHA,90
+229,Tarkowski,EVE,16,DEF,11.0,3,False,NFO,90
 230,Branthwaite,EVE,3,DEF,11.0,2,True,MUN,90
 230,Branthwaite,EVE,6,DEF,10.0,3,False,HUL,90
 230,Branthwaite,EVE,9,DEF,7.778,3,False,NEW,81
 230,Branthwaite,EVE,10,DEF,11.25,2,True,COV,88
 230,Branthwaite,EVE,11,DEF,17.0,4,False,BRE,90
 230,Branthwaite,EVE,15,DEF,11.0,4,False,BHA,90
+230,Branthwaite,EVE,16,DEF,10.0,3,False,NFO,90
 231,Keane,EVE,6,DEF,7.0,3,False,HUL,90
 232,O'Brien,EVE,9,DEF,5.0,3,False,NEW,90
 232,O'Brien,EVE,11,DEF,11.0,4,False,BRE,90
+232,O'Brien,EVE,16,DEF,6.0,3,False,NFO,45
 233,Mykolenko,EVE,3,DEF,6.0,2,True,MUN,90
 233,Mykolenko,EVE,9,DEF,7.0,3,False,NEW,90
 233,Mykolenko,EVE,10,DEF,11.0,2,True,COV,90
 233,Mykolenko,EVE,11,DEF,11.0,4,False,BRE,90
 233,Mykolenko,EVE,15,DEF,5.0,4,False,BHA,90
+233,Mykolenko,EVE,16,DEF,7.59,3,False,NFO,83
 236,Dewsbury-Hall,EVE,3,MID,11.0,2,True,MUN,90
 236,Dewsbury-Hall,EVE,6,MID,10.0,3,False,HUL,90
 236,Dewsbury-Hall,EVE,9,MID,7.0,3,False,NEW,90
 236,Dewsbury-Hall,EVE,10,MID,9.0,2,True,COV,90
 236,Dewsbury-Hall,EVE,11,MID,10.588,4,False,BRE,68
 236,Dewsbury-Hall,EVE,15,MID,3.0,4,False,BHA,90
+236,Dewsbury-Hall,EVE,16,MID,11.0,3,False,NFO,90
 237,Ndiaye,MCI,3,MID,5.233,2,True,COV,86
 237,Ndiaye,MCI,6,MID,1.636,4,False,LIV,55
 237,Ndiaye,MCI,9,MID,3.462,4,True,BHA,78
 237,Ndiaye,MCI,10,MID,9.0,3,False,NFO,90
 237,Ndiaye,MCI,11,MID,4.675,2,True,FUL,77
 237,Ndiaye,MCI,15,MID,0.0,3,True,CHE,45
+237,Ndiaye,MCI,16,MID,4.675,3,True,HUL,77
 238,Grealish,EVE,6,MID,5.294,3,False,HUL,85
 238,Grealish,EVE,11,MID,4.0,4,False,BRE,45
 238,Grealish,EVE,15,MID,5.806,4,False,BHA,62
+238,Grealish,EVE,16,MID,2.0,3,False,NFO,45
 239,Garner,EVE,3,MID,9.474,2,True,MUN,76
 239,Garner,EVE,6,MID,12.0,3,False,HUL,90
 239,Garner,EVE,9,MID,11.0,3,False,NEW,90
 239,Garner,EVE,10,MID,10.0,2,True,COV,90
 239,Garner,EVE,11,MID,21.429,4,False,BRE,84
 239,Garner,EVE,15,MID,12.0,4,False,BHA,90
+239,Garner,EVE,16,MID,13.0,3,False,NFO,90
 240,Iroegbunam,HUL,9,MID,10.658,2,True,IPS,76
 240,Iroegbunam,HUL,10,MID,7.297,5,False,ARS,74
 240,Iroegbunam,HUL,11,MID,14.318,4,True,BHA,44
 241,McNeil,CRY,9,MID,13.026,3,False,TOT,76
 241,McNeil,CRY,11,MID,10.227,2,False,COV,88
+241,McNeil,CRY,16,MID,10.0,3,False,SUN,45
 242,George,EVE,3,MID,4.0,2,True,MUN,90
 242,George,EVE,9,MID,7.0,3,False,NEW,90
 242,George,EVE,10,MID,8.09,2,True,COV,89
 242,George,EVE,11,MID,12.0,4,False,BRE,45
+242,George,EVE,16,MID,0.0,3,False,NFO,90
 244,Armstrong,EVE,3,MID,5.0,2,True,MUN,90
 244,Armstrong,EVE,6,MID,12.857,3,False,HUL,77
 244,Armstrong,EVE,9,MID,3.0,3,False,NEW,90
 244,Armstrong,EVE,10,MID,12.5,2,True,COV,72
 244,Armstrong,EVE,11,MID,9.0,4,False,BRE,90
+244,Armstrong,EVE,16,MID,8.0,3,False,NFO,45
 245,Dibling,EVE,10,MID,8.75,2,True,COV,72
 245,Dibling,EVE,15,MID,5.0,4,False,BHA,90
+245,Dibling,EVE,16,MID,6.0,3,False,NFO,45
 246,Röhl,EVE,3,MID,7.297,2,True,MUN,74
 246,Röhl,EVE,9,MID,7.0,3,False,NEW,90
 246,Röhl,EVE,10,MID,11.25,2,True,COV,72
 246,Röhl,EVE,11,MID,14.559,4,False,BRE,68
 246,Röhl,EVE,15,MID,4.138,4,False,BHA,87
+246,Röhl,EVE,16,MID,10.0,3,False,NFO,45
 247,Hackney,EVE,15,MID,7.258,4,False,BHA,62
+247,Hackney,EVE,16,MID,14.0,3,False,NFO,45
 249,Barry,EVE,3,FWD,4.0,2,True,MUN,90
 249,Barry,EVE,6,FWD,3.176,3,False,HUL,85
 249,Barry,EVE,9,FWD,2.278,3,False,NEW,79
 249,Barry,EVE,10,FWD,4.0,2,True,COV,90
 249,Barry,EVE,11,FWD,6.618,4,False,BRE,68
 249,Barry,EVE,15,FWD,0.0,4,False,BHA,62
+249,Barry,EVE,16,FWD,1.0,3,False,NFO,90
 253,Andersen,FUL,3,DEF,7.0,2,True,CRY,90
 254,Robinson,FUL,3,DEF,5.769,2,True,CRY,78
 254,Robinson,FUL,9,DEF,10.0,3,False,AVL,90
 254,Robinson,FUL,10,DEF,5.0,3,True,NEW,90
 254,Robinson,FUL,15,DEF,6.0,3,True,BRE,90
+254,Robinson,FUL,16,DEF,9.375,4,False,LEE,48
 255,J.Cuenca,FUL,15,DEF,8.182,3,True,BRE,66
 256,Tete,FUL,6,DEF,7.0,2,False,IPS,90
 256,Tete,FUL,11,DEF,14.0,5,False,MCI,90
 256,Tete,FUL,15,DEF,15.395,3,True,BRE,76
+256,Tete,FUL,16,DEF,9.0,4,False,LEE,90
 257,Bassey,FUL,3,DEF,2.0,2,True,CRY,90
 257,Bassey,FUL,6,DEF,12.0,2,False,IPS,90
 257,Bassey,FUL,9,DEF,3.0,3,False,AVL,90
 257,Bassey,FUL,10,DEF,8.0,3,True,NEW,90
 257,Bassey,FUL,11,DEF,5.0,5,False,MCI,90
+257,Bassey,FUL,16,DEF,10.0,4,False,LEE,90
 258,Castagne,FUL,3,DEF,7.0,2,True,CRY,90
 258,Castagne,FUL,9,DEF,5.233,3,False,AVL,86
 258,Castagne,FUL,10,DEF,3.553,3,True,NEW,76
+258,Castagne,FUL,16,DEF,1.111,4,False,LEE,81
 259,Diop,IPS,3,DEF,11.0,4,True,LIV,90
 259,Diop,IPS,6,DEF,6.0,2,True,FUL,90
 259,Diop,IPS,9,DEF,11.0,3,False,HUL,90
 259,Diop,IPS,10,DEF,7.0,3,True,BOU,90
 259,Diop,IPS,11,DEF,7.0,3,False,TOT,90
 259,Diop,IPS,15,DEF,8.0,3,True,NEW,45
+259,Diop,IPS,16,DEF,12.0,4,False,BHA,90
 260,Wilson,LEE,9,MID,4.337,3,False,BOU,83
 260,Wilson,LEE,15,MID,11.688,4,False,LIV,77
+260,Wilson,LEE,16,MID,5.172,2,True,FUL,87
 261,Iwobi,FUL,3,MID,4.39,2,True,CRY,82
 261,Iwobi,FUL,6,MID,11.512,2,False,IPS,86
 261,Iwobi,FUL,9,MID,7.297,3,False,AVL,74
 261,Iwobi,FUL,10,MID,3.0,3,True,NEW,90
 261,Iwobi,FUL,11,MID,6.522,5,False,MCI,69
 261,Iwobi,FUL,15,MID,7.105,3,True,BRE,76
+261,Iwobi,FUL,16,MID,2.687,4,False,LEE,67
 263,Kevin,FUL,15,MID,8.289,3,True,BRE,76
 264,Bobb,FUL,3,MID,4.615,2,True,CRY,78
 264,Bobb,FUL,6,MID,6.0,2,False,IPS,75
@@ -568,6 +663,8 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 265,Berge,FUL,10,MID,18.0,3,True,NEW,90
 265,Berge,FUL,11,MID,14.0,5,False,MCI,90
 265,Berge,FUL,15,MID,8.0,3,True,BRE,90
+265,Berge,FUL,16,MID,11.0,4,False,LEE,90
+266,Cairney,FUL,16,MID,6.0,4,False,LEE,45
 267,Lukić,IPS,3,MID,4.0,4,True,LIV,90
 267,Lukić,IPS,6,MID,13.0,2,True,FUL,90
 267,Lukić,IPS,11,MID,16.0,3,False,TOT,90
@@ -581,23 +678,27 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 269,Sessegnon,FUL,11,DEF,6.585,5,False,MCI,82
 271,Muniz,FUL,11,FWD,1.098,5,False,MCI,82
 271,Muniz,FUL,15,FWD,0.0,3,True,BRE,90
+271,Muniz,FUL,16,FWD,4.03,4,False,LEE,67
 277,Egan,HUL,3,DEF,7.0,3,True,AVL,90
 277,Egan,HUL,6,DEF,6.0,3,True,EVE,90
 277,Egan,HUL,9,DEF,12.0,2,True,IPS,45
 277,Egan,HUL,10,DEF,9.0,5,False,ARS,90
 277,Egan,HUL,15,DEF,12.0,3,True,TOT,90
+277,Egan,HUL,16,DEF,5.488,5,False,MCI,82
 279,Ajayi,HUL,3,DEF,6.0,3,True,AVL,90
 279,Ajayi,HUL,6,DEF,7.0,3,True,EVE,90
 279,Ajayi,HUL,9,DEF,11.0,2,True,IPS,90
 279,Ajayi,HUL,10,DEF,10.588,5,False,ARS,68
 279,Ajayi,HUL,11,DEF,6.0,4,True,BHA,90
 279,Ajayi,HUL,15,DEF,11.0,3,True,TOT,90
+279,Ajayi,HUL,16,DEF,3.0,5,False,MCI,90
 280,Coyle,HUL,3,DEF,0.0,3,True,AVL,63
 280,Coyle,HUL,6,DEF,2.0,3,True,EVE,90
 280,Coyle,HUL,9,DEF,2.368,2,True,IPS,76
 280,Coyle,HUL,10,DEF,1.5,5,False,ARS,60
 280,Coyle,HUL,11,DEF,4.337,4,True,BHA,83
 280,Coyle,HUL,15,DEF,5.844,3,True,TOT,77
+280,Coyle,HUL,16,DEF,6.0,5,False,MCI,45
 282,Giles,HUL,3,DEF,4.0,3,True,AVL,90
 282,Giles,HUL,6,DEF,0.0,3,True,EVE,63
 282,Giles,HUL,9,DEF,5.0,2,True,IPS,90
@@ -605,16 +706,19 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 286,Belloumi,HUL,3,MID,13.333,3,True,AVL,81
 286,Belloumi,HUL,9,MID,5.0,2,True,IPS,90
 286,Belloumi,HUL,11,MID,7.0,4,True,BHA,90
+286,Belloumi,HUL,16,MID,6.0,5,False,MCI,90
 289,Crooks,HUL,6,MID,8.438,3,True,EVE,64
 289,Crooks,HUL,9,MID,6.0,2,True,IPS,45
 289,Crooks,HUL,11,MID,2.687,4,True,BHA,67
 289,Crooks,HUL,15,MID,7.013,3,True,TOT,77
+289,Crooks,HUL,16,MID,7.397,5,False,MCI,73
 290,Slater,HUL,3,MID,6.0,3,True,AVL,90
 290,Slater,HUL,6,MID,7.297,3,True,EVE,74
 290,Slater,HUL,9,MID,6.067,2,True,IPS,89
 290,Slater,HUL,10,MID,6.0,5,False,ARS,90
 290,Slater,HUL,11,MID,10.0,4,True,BHA,90
 290,Slater,HUL,15,MID,5.0,3,True,TOT,90
+290,Slater,HUL,16,MID,11.0,5,False,MCI,90
 295,McBurnie,HUL,3,FWD,3.0,3,True,AVL,90
 295,McBurnie,HUL,6,FWD,5.0,3,True,EVE,90
 295,McBurnie,HUL,9,FWD,5.0,2,True,IPS,90
@@ -628,6 +732,7 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 304,O'Shea,IPS,10,DEF,9.0,3,True,BOU,90
 304,O'Shea,IPS,11,DEF,10.0,3,False,TOT,90
 304,O'Shea,IPS,15,DEF,3.0,3,True,NEW,90
+304,O'Shea,IPS,16,DEF,11.0,4,False,BHA,90
 305,Davis,IPS,3,DEF,6.0,4,True,LIV,90
 305,Davis,IPS,6,DEF,4.0,2,True,FUL,90
 305,Davis,IPS,9,DEF,7.0,3,False,HUL,90
@@ -636,14 +741,17 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 305,Davis,IPS,15,DEF,3.0,3,True,NEW,90
 306,Greaves,IPS,3,DEF,7.0,4,True,LIV,90
 306,Greaves,IPS,15,DEF,8.0,3,True,NEW,90
+306,Greaves,IPS,16,DEF,13.0,4,False,BHA,90
 308,Furlong,IPS,11,DEF,3.0,3,False,TOT,90
 310,Matusiwa,IPS,15,MID,6.0,3,True,NEW,45
+310,Matusiwa,IPS,16,MID,9.0,4,False,BHA,90
 313,Clarke,IPS,10,MID,7.297,3,True,BOU,37
 313,Clarke,IPS,11,MID,10.588,3,False,TOT,34
 315,Fatawu,IPS,3,MID,6.923,4,True,LIV,78
 315,Fatawu,IPS,9,MID,6.522,3,False,HUL,69
 315,Fatawu,IPS,11,MID,7.941,3,False,TOT,34
 315,Fatawu,IPS,15,MID,5.0,3,True,NEW,90
+315,Fatawu,IPS,16,MID,5.143,4,False,BHA,70
 316,Emersonn,IPS,3,FWD,4.154,4,True,LIV,65
 316,Emersonn,IPS,6,FWD,5.143,2,True,FUL,70
 316,Emersonn,IPS,9,FWD,4.737,3,False,HUL,76
@@ -654,30 +762,35 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 318,Philogene,IPS,10,MID,6.792,3,True,BOU,53
 328,Struijk,BHA,6,DEF,6.429,3,False,SUN,56
 328,Struijk,BHA,15,DEF,14.0,3,True,EVE,90
+328,Struijk,BHA,16,DEF,8.0,2,True,IPS,90
 330,Bogle,LEE,3,DEF,3.0,4,False,BHA,60
 330,Bogle,LEE,6,DEF,1.059,5,False,ARS,85
 330,Bogle,LEE,9,DEF,4.0,3,False,BOU,90
 330,Bogle,LEE,10,DEF,1.0,3,True,TOT,90
 330,Bogle,LEE,11,DEF,3.176,4,False,CHE,85
 330,Bogle,LEE,15,DEF,4.0,4,False,LIV,90
+330,Bogle,LEE,16,DEF,6.0,2,True,FUL,90
 331,Gudmundsson,LEE,3,DEF,5.0,4,False,BHA,90
 331,Gudmundsson,LEE,6,DEF,3.0,5,False,ARS,90
 331,Gudmundsson,LEE,9,DEF,4.219,3,False,BOU,64
 331,Gudmundsson,LEE,10,DEF,10.0,3,True,TOT,45
 331,Gudmundsson,LEE,11,DEF,1.0,4,False,CHE,90
 331,Gudmundsson,LEE,15,DEF,7.0,4,False,LIV,90
+331,Gudmundsson,LEE,16,DEF,2.951,2,True,FUL,61
 332,Justin,LEE,3,DEF,10.0,4,False,BHA,90
 332,Justin,LEE,6,DEF,6.923,5,False,ARS,78
 332,Justin,LEE,9,DEF,6.506,3,False,BOU,83
 332,Justin,LEE,10,DEF,10.0,3,True,TOT,90
 332,Justin,LEE,11,DEF,11.0,4,False,CHE,90
 332,Justin,LEE,15,DEF,6.0,4,False,LIV,90
+332,Justin,LEE,16,DEF,5.902,2,True,FUL,61
 334,Muharemović,LEE,3,DEF,13.0,4,False,BHA,90
 334,Muharemović,LEE,6,DEF,10.0,5,False,ARS,90
 334,Muharemović,LEE,9,DEF,12.0,3,False,BOU,90
 334,Muharemović,LEE,10,DEF,14.0,3,True,TOT,90
 334,Muharemović,LEE,11,DEF,6.0,4,False,CHE,90
 334,Muharemović,LEE,15,DEF,11.0,4,False,LIV,90
+334,Muharemović,LEE,16,DEF,5.0,2,True,FUL,90
 335,Stach,LEE,3,MID,6.0,4,False,BHA,90
 335,Stach,LEE,6,MID,7.0,5,False,ARS,90
 336,Okafor,LEE,3,MID,0.0,4,False,BHA,61
@@ -689,9 +802,11 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 338,Ampadu,LEE,10,MID,10.0,3,True,TOT,90
 338,Ampadu,LEE,11,MID,14.0,4,False,CHE,90
 338,Ampadu,LEE,15,MID,13.0,4,False,LIV,90
+338,Ampadu,LEE,16,MID,7.0,2,True,FUL,90
 339,Longstaff,LEE,10,MID,6.0,3,True,TOT,90
 339,Longstaff,LEE,11,MID,5.0,4,False,CHE,90
 339,Longstaff,LEE,15,MID,7.0,4,False,LIV,90
+339,Longstaff,LEE,16,MID,4.0,2,True,FUL,90
 340,Gelhardt,HUL,6,MID,14.062,3,True,EVE,64
 340,Gelhardt,HUL,10,MID,9.0,5,False,ARS,30
 343,James,LEE,9,MID,9.844,3,False,BOU,64
@@ -701,12 +816,14 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 345,Tanaka,LEE,10,MID,14.211,3,True,TOT,76
 345,Tanaka,LEE,11,MID,11.647,4,False,CHE,85
 345,Tanaka,LEE,15,MID,12.532,4,False,LIV,79
+345,Tanaka,LEE,16,MID,10.328,2,True,FUL,61
 346,Calvert-Lewin,LEE,3,FWD,3.75,4,False,BHA,72
 346,Calvert-Lewin,LEE,6,FWD,4.0,5,False,ARS,90
 346,Calvert-Lewin,LEE,9,FWD,1.0,3,False,BOU,90
 346,Calvert-Lewin,LEE,10,FWD,3.0,3,True,TOT,90
 346,Calvert-Lewin,LEE,11,FWD,5.0,4,False,CHE,90
 346,Calvert-Lewin,LEE,15,FWD,3.0,4,False,LIV,90
+346,Calvert-Lewin,LEE,16,FWD,3.0,2,True,FUL,90
 347,Nmecha,LEE,10,FWD,2.368,3,True,TOT,76
 356,Virgil,LIV,3,DEF,7.0,2,False,IPS,90
 356,Virgil,LIV,6,DEF,4.0,4,True,MCI,90
@@ -719,6 +836,7 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 358,Kerkez,LIV,10,DEF,4.0,2,False,CRY,90
 358,Kerkez,LIV,11,DEF,4.0,2,True,MUN,90
 358,Kerkez,LIV,15,DEF,8.0,3,True,LEE,90
+358,Kerkez,LIV,16,DEF,5.0,3,True,TOT,90
 359,Gomez,LIV,15,DEF,4.557,3,True,LEE,79
 362,Jacquet,LIV,3,DEF,9.0,2,False,IPS,90
 362,Jacquet,LIV,6,DEF,12.414,4,True,MCI,87
@@ -726,21 +844,25 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 362,Jacquet,LIV,10,DEF,12.0,2,False,CRY,90
 362,Jacquet,LIV,11,DEF,5.0,2,True,MUN,90
 362,Jacquet,LIV,15,DEF,10.0,3,True,LEE,90
+362,Jacquet,LIV,16,DEF,13.0,3,True,TOT,90
 366,Wirtz,LIV,3,MID,4.0,2,False,IPS,90
 366,Wirtz,LIV,6,MID,5.538,4,True,MCI,65
 366,Wirtz,LIV,9,MID,4.5,4,True,ARS,80
 366,Wirtz,LIV,10,MID,10.0,2,False,CRY,90
 366,Wirtz,LIV,11,MID,8.0,2,True,MUN,90
 366,Wirtz,LIV,15,MID,9.0,3,True,LEE,90
+366,Wirtz,LIV,16,MID,7.0,3,True,TOT,90
 367,Gakpo,LIV,3,MID,10.0,2,False,IPS,90
 367,Gakpo,LIV,9,MID,5.455,4,True,ARS,66
 367,Gakpo,LIV,10,MID,6.0,2,False,CRY,75
 367,Gakpo,LIV,15,MID,7.0,3,True,LEE,90
+367,Gakpo,LIV,16,MID,6.207,3,True,TOT,87
 368,Szoboszlai,LIV,3,MID,9.0,2,False,IPS,90
 368,Szoboszlai,LIV,9,MID,19.688,4,True,ARS,32
 368,Szoboszlai,LIV,10,MID,9.265,2,False,CRY,68
 368,Szoboszlai,LIV,11,MID,10.0,2,True,MUN,90
 368,Szoboszlai,LIV,15,MID,7.0,3,True,LEE,90
+368,Szoboszlai,LIV,16,MID,4.675,3,True,TOT,77
 369,Ngumoha,LIV,11,MID,10.519,2,True,MUN,77
 371,Gravenberch,LIV,6,MID,11.803,4,True,MCI,61
 372,Mac Allister,LIV,3,MID,11.928,2,False,IPS,83
@@ -748,8 +870,10 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 372,Mac Allister,LIV,9,MID,11.0,4,True,ARS,90
 372,Mac Allister,LIV,10,MID,14.0,2,False,CRY,90
 372,Mac Allister,LIV,11,MID,11.408,2,True,MUN,71
+372,Mac Allister,LIV,16,MID,13.0,3,True,TOT,90
 375,Nyoni,LIV,9,MID,9.474,4,True,ARS,57
 375,Nyoni,LIV,15,MID,16.0,3,True,LEE,90
+375,Nyoni,LIV,16,MID,15.0,3,True,TOT,90
 377,Munoz,LIV,3,MID,5.714,2,False,IPS,63
 377,Munoz,LIV,6,MID,6.0,4,True,MCI,90
 377,Munoz,LIV,15,MID,2.903,3,True,LEE,62
@@ -758,6 +882,7 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 379,Isak,LIV,10,FWD,3.0,2,False,CRY,90
 379,Isak,LIV,11,FWD,7.5,2,True,MUN,84
 379,Isak,LIV,15,FWD,3.418,3,True,LEE,79
+379,Isak,LIV,16,FWD,1.184,3,True,TOT,76
 381,Koumas,LIV,6,MID,2.432,4,True,MCI,74
 387,O'Reilly,MCI,6,DEF,4.154,4,False,LIV,65
 387,O'Reilly,MCI,10,DEF,6.0,3,False,NFO,45
@@ -767,6 +892,7 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 388,Guéhi,MCI,10,DEF,2.0,3,False,NFO,45
 388,Guéhi,MCI,11,DEF,7.0,2,True,FUL,90
 388,Guéhi,MCI,15,DEF,6.0,3,True,CHE,90
+388,Guéhi,MCI,16,DEF,5.0,3,True,HUL,90
 389,Matheus N.,MCI,6,DEF,5.0,4,False,LIV,90
 389,Matheus N.,MCI,9,DEF,5.0,4,True,BHA,90
 389,Matheus N.,MCI,10,DEF,10.0,3,False,NFO,45
@@ -776,15 +902,18 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 390,Rúben,MCI,10,DEF,4.0,3,False,NFO,90
 390,Rúben,MCI,11,DEF,8.0,2,True,FUL,90
 390,Rúben,MCI,15,DEF,6.0,3,True,CHE,90
+390,Rúben,MCI,16,DEF,5.488,3,True,HUL,82
 391,Gvardiol,MCI,3,DEF,8.0,2,True,COV,90
 391,Gvardiol,MCI,9,DEF,6.923,4,True,BHA,78
 391,Gvardiol,MCI,10,DEF,8.0,3,False,NFO,45
 391,Gvardiol,MCI,15,DEF,2.0,3,True,CHE,90
+391,Gvardiol,MCI,16,DEF,2.0,3,True,HUL,90
 393,Khusanov,MCI,3,DEF,6.0,2,True,COV,90
 393,Khusanov,MCI,9,DEF,11.0,4,True,BHA,90
 393,Khusanov,MCI,10,DEF,4.0,3,False,NFO,90
 393,Khusanov,MCI,11,DEF,7.0,2,True,FUL,90
 393,Khusanov,MCI,15,DEF,8.0,3,True,CHE,90
+393,Khusanov,MCI,16,DEF,9.0,3,True,HUL,90
 397,Semenyo,MCI,3,MID,4.0,2,True,COV,90
 397,Semenyo,MCI,6,MID,3.0,4,False,LIV,90
 397,Semenyo,MCI,15,MID,2.0,3,True,CHE,45
@@ -793,11 +922,13 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 399,Cherki,MCI,6,MID,6.0,4,False,LIV,90
 399,Cherki,MCI,9,MID,5.143,4,True,BHA,35
 399,Cherki,MCI,10,MID,5.0,3,False,NFO,90
+399,Cherki,MCI,16,MID,4.337,3,True,HUL,83
 400,Doku,MCI,6,MID,0.0,4,False,LIV,34
 400,Doku,MCI,9,MID,11.0,4,True,BHA,90
 400,Doku,MCI,10,MID,3.0,3,False,NFO,90
 400,Doku,MCI,11,MID,5.0,2,True,FUL,90
 400,Doku,MCI,15,MID,6.0,3,True,CHE,90
+400,Doku,MCI,16,MID,11.0,3,True,HUL,90
 401,Marmoush,TOT,3,FWD,0.0,3,False,NFO,83
 401,Marmoush,TOT,9,FWD,5.921,2,True,CRY,76
 401,Marmoush,TOT,10,FWD,4.219,4,False,LEE,64
@@ -808,13 +939,16 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 405,N.Gonzalez,NEW,9,MID,8.571,3,True,EVE,63
 405,N.Gonzalez,NEW,10,MID,7.5,2,False,FUL,60
 405,N.Gonzalez,NEW,15,MID,12.0,2,False,IPS,90
+405,N.Gonzalez,NEW,16,MID,10.8,4,False,BRE,75
 411,Haaland,MCI,3,FWD,7.0,2,True,COV,90
 411,Haaland,MCI,6,FWD,5.696,4,False,LIV,79
 411,Haaland,MCI,9,FWD,1.0,4,True,BHA,90
 411,Haaland,MCI,10,FWD,0.0,3,False,NFO,90
 411,Haaland,MCI,11,FWD,0.0,2,True,FUL,90
 411,Haaland,MCI,15,FWD,3.0,3,True,CHE,90
+411,Haaland,MCI,16,FWD,3.0,3,True,HUL,90
 415,Dorgu,MUN,11,MID,8.438,4,False,LIV,64
+415,Dorgu,MUN,16,MID,6.0,5,False,ARS,45
 416,De Ligt,MUN,11,DEF,11.0,4,False,LIV,90
 417,Dalot,MUN,3,DEF,4.337,3,False,EVE,83
 417,Dalot,MUN,6,DEF,14.516,3,True,TOT,31
@@ -822,12 +956,14 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 417,Dalot,MUN,10,DEF,8.308,3,True,AVL,65
 417,Dalot,MUN,11,DEF,6.0,4,False,LIV,90
 417,Dalot,MUN,15,DEF,5.233,2,False,CRY,86
+417,Dalot,MUN,16,DEF,10.0,5,False,ARS,90
 418,Maguire,MUN,3,DEF,12.0,3,False,EVE,90
 418,Maguire,MUN,6,DEF,9.0,3,True,TOT,90
 418,Maguire,MUN,9,DEF,8.0,4,False,CHE,90
 418,Maguire,MUN,10,DEF,4.0,3,True,AVL,45
 418,Maguire,MUN,11,DEF,18.529,4,False,LIV,68
 418,Maguire,MUN,15,DEF,4.0,2,False,CRY,90
+418,Maguire,MUN,16,DEF,2.0,5,False,ARS,90
 419,Martinez,MUN,3,DEF,10.0,3,False,EVE,90
 419,Martinez,MUN,6,DEF,11.0,3,True,TOT,90
 419,Martinez,MUN,9,DEF,4.355,4,False,CHE,62
@@ -838,20 +974,24 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 421,Heaven,MUN,10,DEF,10.0,3,True,AVL,45
 421,Heaven,MUN,15,DEF,7.258,2,False,CRY,62
 422,Mazraoui,MUN,10,DEF,8.0,3,True,AVL,90
+422,Mazraoui,MUN,16,DEF,5.114,5,False,ARS,88
 423,Shaw,MUN,3,DEF,8.0,3,False,EVE,90
 423,Shaw,MUN,6,DEF,13.0,3,True,TOT,90
 423,Shaw,MUN,15,DEF,2.0,2,False,CRY,90
+423,Shaw,MUN,16,DEF,8.0,5,False,ARS,90
 426,B.Fernandes,MUN,3,MID,2.0,3,False,EVE,90
 426,B.Fernandes,MUN,6,MID,6.0,3,True,TOT,90
 426,B.Fernandes,MUN,9,MID,8.0,4,False,CHE,90
 426,B.Fernandes,MUN,10,MID,1.0,3,True,AVL,90
 426,B.Fernandes,MUN,11,MID,9.0,4,False,LIV,90
 426,B.Fernandes,MUN,15,MID,8.0,2,False,CRY,90
+426,B.Fernandes,MUN,16,MID,4.0,5,False,ARS,90
 427,Mbeumo,MUN,3,MID,8.0,3,False,EVE,90
 427,Mbeumo,MUN,6,MID,2.0,3,True,TOT,90
 427,Mbeumo,MUN,9,MID,5.0,4,False,CHE,90
 427,Mbeumo,MUN,10,MID,1.098,3,True,AVL,82
 427,Mbeumo,MUN,15,MID,5.0,2,False,CRY,90
+427,Mbeumo,MUN,16,MID,2.308,5,False,ARS,78
 428,Cunha,MUN,3,MID,3.913,3,False,EVE,69
 428,Cunha,MUN,6,MID,14.0,3,True,TOT,90
 428,Cunha,MUN,9,MID,8.308,4,False,CHE,65
@@ -859,7 +999,9 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 428,Cunha,MUN,11,MID,6.0,4,False,LIV,45
 429,Rashford,MUN,3,MID,5.217,3,False,EVE,69
 429,Rashford,MUN,15,MID,0.0,2,False,CRY,45
+429,Rashford,MUN,16,MID,2.0,5,False,ARS,90
 430,Mount,MUN,15,MID,7.0,2,False,CRY,90
+430,Mount,MUN,16,MID,12.0,5,False,ARS,45
 431,Amad,MUN,6,MID,6.207,3,True,TOT,58
 431,Amad,MUN,9,MID,11.842,4,False,CHE,76
 431,Amad,MUN,10,MID,5.538,3,True,AVL,65
@@ -868,6 +1010,7 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 432,Mainoo,MUN,9,MID,8.438,4,False,CHE,32
 432,Mainoo,MUN,10,MID,15.0,3,True,AVL,90
 432,Mainoo,MUN,11,MID,15.698,4,False,LIV,86
+432,Mainoo,MUN,16,MID,5.769,5,False,ARS,78
 440,Zirkzee,MUN,6,FWD,5.806,3,True,TOT,31
 440,Zirkzee,MUN,11,FWD,10.0,4,False,LIV,45
 440,Zirkzee,MUN,15,FWD,2.0,2,False,CRY,45
@@ -876,30 +1019,36 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 445,Thiaw,NEW,10,DEF,8.571,2,False,FUL,84
 445,Thiaw,NEW,11,DEF,7.0,4,True,ARS,90
 445,Thiaw,NEW,15,DEF,10.0,2,False,IPS,90
+445,Thiaw,NEW,16,DEF,6.0,4,False,BRE,90
 446,Schär,NEW,9,DEF,10.0,3,True,EVE,90
 447,Botman,NEW,3,DEF,9.0,3,True,BOU,90
 447,Botman,NEW,6,DEF,10.0,2,False,COV,90
+447,Botman,NEW,16,DEF,20.323,4,False,BRE,31
 448,Burn,NEW,9,DEF,6.0,3,True,EVE,90
 448,Burn,NEW,10,DEF,11.0,2,False,FUL,90
 448,Burn,NEW,11,DEF,12.0,4,True,ARS,90
 448,Burn,NEW,15,DEF,24.828,2,False,IPS,87
+448,Burn,NEW,16,DEF,20.172,4,False,BRE,58
 449,Hall,NEW,3,DEF,6.067,3,True,BOU,89
 449,Hall,NEW,6,DEF,6.0,2,False,COV,90
 449,Hall,NEW,9,DEF,6.0,3,True,EVE,90
 449,Hall,NEW,10,DEF,12.0,2,False,FUL,90
 449,Hall,NEW,11,DEF,4.0,4,True,ARS,90
 449,Hall,NEW,15,DEF,10.0,2,False,IPS,90
+449,Hall,NEW,16,DEF,11.0,4,False,BRE,90
 450,Livramento,NEW,11,DEF,2.0,4,True,ARS,45
 452,Bruno G.,ARS,9,MID,8.852,4,False,LIV,61
 452,Bruno G.,ARS,10,MID,7.159,3,True,HUL,88
 452,Bruno G.,ARS,11,MID,6.522,3,False,NEW,69
 452,Bruno G.,ARS,15,MID,6.067,3,True,BOU,89
+452,Bruno G.,ARS,16,MID,8.78,2,True,MUN,82
 453,Barnes,NEW,3,MID,6.0,3,True,BOU,90
 453,Barnes,NEW,6,MID,7.0,2,False,COV,90
 453,Barnes,NEW,9,MID,4.0,3,True,EVE,90
 453,Barnes,NEW,10,MID,8.0,2,False,FUL,90
 453,Barnes,NEW,11,MID,6.0,4,True,ARS,90
 453,Barnes,NEW,15,MID,7.2,2,False,IPS,75
+453,Barnes,NEW,16,MID,7.0,4,False,BRE,90
 454,Elanga,NEW,3,MID,4.737,3,True,BOU,76
 454,Elanga,NEW,9,MID,2.4,3,True,EVE,75
 454,Elanga,NEW,11,MID,6.0,4,True,ARS,45
@@ -907,23 +1056,29 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 455,Tonali,TOT,6,MID,9.0,3,False,MUN,90
 455,Tonali,TOT,9,MID,10.0,2,True,CRY,90
 455,Tonali,TOT,10,MID,2.0,4,False,LEE,90
+455,Tonali,TOT,16,MID,3.0,4,False,LIV,90
 456,J.Ramsey,NEW,11,MID,8.0,4,True,ARS,45
 456,J.Ramsey,NEW,15,MID,9.31,2,False,IPS,87
+456,J.Ramsey,NEW,16,MID,10.0,4,False,BRE,90
 457,J.Murphy,NEW,6,MID,3.103,2,False,COV,58
 457,J.Murphy,NEW,10,MID,7.0,2,False,FUL,90
 457,J.Murphy,NEW,11,MID,6.0,4,True,ARS,45
 457,J.Murphy,NEW,15,MID,4.0,2,False,IPS,90
+457,J.Murphy,NEW,16,MID,6.585,4,False,BRE,82
 458,Joelinton,NEW,6,MID,14.516,2,False,COV,31
 458,Joelinton,NEW,9,MID,7.297,3,True,EVE,74
 458,Joelinton,NEW,15,MID,16.5,2,False,IPS,60
+458,Joelinton,NEW,16,MID,10.862,4,False,BRE,58
 459,L.Miley,NEW,3,MID,5.806,3,True,BOU,62
 459,L.Miley,NEW,6,MID,9.31,2,False,COV,58
 459,L.Miley,NEW,11,MID,8.0,4,True,ARS,90
 459,L.Miley,NEW,15,MID,6.0,2,False,IPS,90
+459,L.Miley,NEW,16,MID,13.0,4,False,BRE,90
 460,Willock,NEW,3,MID,4.355,3,True,BOU,62
 460,Willock,NEW,6,MID,3.103,2,False,COV,58
 460,Willock,NEW,9,MID,10.0,3,True,EVE,63
 460,Willock,NEW,11,MID,10.976,4,True,ARS,82
+460,Willock,NEW,16,MID,5.806,4,False,BRE,31
 461,Touré,NEW,6,MID,11.613,2,False,COV,31
 462,Steur,NEW,10,MID,11.096,2,False,FUL,73
 462,Steur,NEW,11,MID,4.0,4,True,ARS,45
@@ -943,6 +1098,7 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 471,Milenković,NFO,9,DEF,9.0,4,False,BRE,90
 471,Milenković,NFO,10,DEF,8.0,4,True,MCI,90
 471,Milenković,NFO,11,DEF,9.0,3,False,BOU,90
+471,Milenković,NFO,16,DEF,9.0,3,True,EVE,90
 472,Murillo,NFO,3,DEF,10.112,3,True,TOT,89
 472,Murillo,NFO,6,DEF,10.0,2,False,CRY,90
 472,Murillo,NFO,9,DEF,15.0,4,False,BRE,90
@@ -957,28 +1113,34 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 474,Jair Cunha,NFO,10,DEF,7.0,4,True,MCI,90
 474,Jair Cunha,NFO,11,DEF,9.0,3,False,BOU,90
 474,Jair Cunha,NFO,15,DEF,3.0,3,False,SUN,90
+474,Jair Cunha,NFO,16,DEF,7.0,3,True,EVE,90
+478,Netz,NFO,16,DEF,4.337,3,True,EVE,83
 480,Gibbs-White,NFO,3,MID,7.0,3,True,TOT,90
 480,Gibbs-White,NFO,6,MID,8.0,2,False,CRY,90
 480,Gibbs-White,NFO,9,MID,1.0,4,False,BRE,90
 480,Gibbs-White,NFO,10,MID,9.0,4,True,MCI,90
 480,Gibbs-White,NFO,11,MID,5.0,3,False,BOU,90
 480,Gibbs-White,NFO,15,MID,10.0,3,False,SUN,90
+480,Gibbs-White,NFO,16,MID,4.0,3,True,EVE,90
 481,Anderson,MCI,3,MID,11.0,2,True,COV,90
 481,Anderson,MCI,6,MID,8.0,4,False,LIV,90
 481,Anderson,MCI,9,MID,13.0,4,True,BHA,90
 481,Anderson,MCI,10,MID,11.0,3,False,NFO,90
 481,Anderson,MCI,11,MID,9.0,2,True,FUL,90
 481,Anderson,MCI,15,MID,7.0,3,True,CHE,90
+481,Anderson,MCI,16,MID,15.366,3,True,HUL,82
 483,Ndoye,NFO,3,MID,7.759,3,True,TOT,58
 483,Ndoye,NFO,6,MID,0.0,2,False,CRY,71
 483,Ndoye,NFO,9,MID,5.625,4,False,BRE,64
 483,Ndoye,NFO,11,MID,4.0,3,False,BOU,45
 483,Ndoye,NFO,15,MID,5.217,3,False,SUN,69
+483,Ndoye,NFO,16,MID,1.184,3,True,EVE,76
 486,McAtee,NFO,3,MID,7.0,3,True,TOT,90
 486,McAtee,NFO,6,MID,15.0,2,False,CRY,90
 486,McAtee,NFO,9,MID,12.0,4,False,BRE,90
 486,McAtee,NFO,10,MID,9.844,4,True,MCI,64
 486,McAtee,NFO,11,MID,16.479,3,False,BOU,71
+488,I.Sangaré,NFO,16,MID,13.0,3,True,EVE,90
 489,Yates,NFO,9,MID,12.0,4,False,BRE,45
 489,Yates,NFO,10,MID,12.692,4,True,MCI,78
 489,Yates,NFO,11,MID,12.0,3,False,BOU,45
@@ -997,22 +1159,27 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 499,Pedro Porro,TOT,10,DEF,4.219,4,False,LEE,64
 499,Pedro Porro,TOT,11,DEF,3.0,2,True,IPS,90
 499,Pedro Porro,TOT,15,DEF,3.0,3,False,HUL,90
+499,Pedro Porro,TOT,16,DEF,7.159,4,False,LIV,88
 501,Danso,SUN,3,DEF,8.0,4,False,BRE,90
 501,Danso,SUN,6,DEF,5.0,4,True,BHA,90
 501,Danso,SUN,15,DEF,7.0,2,True,NFO,90
+501,Danso,SUN,16,DEF,14.0,2,True,CRY,90
 502,Robertson,TOT,9,DEF,3.553,2,True,CRY,76
 502,Robertson,TOT,10,DEF,5.0,4,False,LEE,90
 502,Robertson,TOT,15,DEF,1.286,3,False,HUL,70
+502,Robertson,TOT,16,DEF,7.714,4,False,LIV,70
 503,Van de Ven,TOT,3,DEF,9.0,3,False,NFO,90
 503,Van de Ven,TOT,9,DEF,3.0,2,True,CRY,90
 503,Van de Ven,TOT,10,DEF,9.0,4,False,LEE,90
 503,Van de Ven,TOT,15,DEF,8.0,3,False,HUL,90
+503,Van de Ven,TOT,16,DEF,11.0,4,False,LIV,90
 504,Vuskovic,BHA,3,DEF,10.0,3,True,LEE,90
 504,Vuskovic,BHA,6,DEF,15.0,3,False,SUN,90
 504,Vuskovic,BHA,9,DEF,9.0,5,False,MCI,90
 504,Vuskovic,BHA,10,DEF,6.0,3,True,BRE,90
 504,Vuskovic,BHA,11,DEF,7.0,3,False,HUL,90
 504,Vuskovic,BHA,15,DEF,20.0,3,True,EVE,90
+504,Vuskovic,BHA,16,DEF,6.0,2,True,IPS,90
 506,Udogie,TOT,3,DEF,4.5,3,False,NFO,60
 506,Udogie,TOT,6,DEF,7.397,3,False,MUN,73
 506,Udogie,TOT,11,DEF,5.769,2,True,IPS,78
@@ -1021,11 +1188,14 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 512,Kudus,TOT,10,MID,9.878,4,False,LEE,82
 512,Kudus,TOT,11,MID,10.0,2,True,IPS,90
 512,Kudus,TOT,15,MID,2.0,3,False,HUL,90
+512,Kudus,TOT,16,MID,9.0,4,False,LIV,90
 514,Tel,TOT,3,MID,2.466,3,False,NFO,73
 514,Tel,TOT,9,MID,9.31,2,True,CRY,87
 514,Tel,TOT,10,MID,10.714,4,False,LEE,42
+514,Tel,TOT,16,MID,5.143,4,False,LIV,70
 515,Maddison,TOT,11,MID,11.429,2,True,IPS,63
 515,Maddison,TOT,15,MID,4.557,3,False,HUL,79
+515,Maddison,TOT,16,MID,7.0,4,False,LIV,90
 516,Bentancur,TOT,3,MID,17.0,3,False,NFO,90
 516,Bentancur,TOT,15,MID,11.0,3,False,HUL,90
 519,Gallagher,TOT,3,MID,11.928,3,False,NFO,83
@@ -1039,22 +1209,26 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 525,Fernandes,TOT,9,MID,10.0,2,True,CRY,90
 525,Fernandes,TOT,10,MID,19.688,4,False,LEE,64
 525,Fernandes,TOT,11,MID,15.0,2,True,IPS,90
+525,Fernandes,TOT,16,MID,14.0,4,False,LIV,90
 526,Solanke,TOT,6,FWD,4.0,3,False,MUN,90
 526,Solanke,TOT,9,FWD,11.077,2,True,CRY,65
 526,Solanke,TOT,10,FWD,7.66,4,False,LEE,47
 526,Solanke,TOT,11,FWD,1.429,2,True,IPS,63
 526,Solanke,TOT,15,FWD,4.0,3,False,HUL,90
+526,Solanke,TOT,16,FWD,4.091,4,False,LIV,88
 532,Ballard,SUN,3,DEF,10.0,4,False,BRE,90
 533,Mukiele,SUN,3,DEF,14.0,4,False,BRE,90
 533,Mukiele,SUN,6,DEF,10.0,4,True,BHA,90
 533,Mukiele,SUN,10,DEF,10.0,3,True,CHE,90
 533,Mukiele,SUN,11,DEF,13.0,3,False,AVL,90
 533,Mukiele,SUN,15,DEF,8.0,2,True,NFO,90
+533,Mukiele,SUN,16,DEF,6.0,2,True,CRY,90
 534,Hume,SUN,6,DEF,8.0,4,True,BHA,90
 534,Hume,SUN,9,DEF,8.514,2,False,COV,74
 534,Hume,SUN,10,DEF,7.0,3,True,CHE,90
 534,Hume,SUN,11,DEF,8.0,3,False,AVL,90
 534,Hume,SUN,15,DEF,4.0,2,True,NFO,90
+534,Hume,SUN,16,DEF,3.0,2,True,CRY,90
 535,Alderete,SUN,9,DEF,13.0,2,False,COV,90
 536,Reinildo,SUN,3,DEF,7.0,4,False,BRE,90
 536,Reinildo,SUN,6,DEF,8.75,4,True,BHA,72
@@ -1062,19 +1236,23 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 536,Reinildo,SUN,10,DEF,7.0,3,True,CHE,90
 536,Reinildo,SUN,11,DEF,7.0,3,False,AVL,90
 536,Reinildo,SUN,15,DEF,3.0,2,True,NFO,90
+536,Reinildo,SUN,16,DEF,6.0,2,True,CRY,90
 539,O'Nien,SUN,9,DEF,7.0,2,False,COV,90
 539,O'Nien,SUN,10,DEF,4.0,3,True,CHE,90
 539,O'Nien,SUN,11,DEF,3.0,3,False,AVL,90
 539,O'Nien,SUN,15,DEF,10.0,2,True,NFO,90
+539,O'Nien,SUN,16,DEF,8.0,2,True,CRY,90
 541,Meunier,SUN,3,DEF,2.857,4,False,BRE,63
 541,Meunier,SUN,6,DEF,0.0,4,True,BHA,33
 541,Meunier,SUN,10,DEF,7.0,3,True,CHE,90
 541,Meunier,SUN,11,DEF,4.0,3,False,AVL,90
+541,Meunier,SUN,16,DEF,2.022,2,True,CRY,89
 542,E.Le Fée,SUN,3,MID,6.0,4,False,BRE,90
 542,E.Le Fée,SUN,6,MID,4.5,4,True,BHA,80
 542,E.Le Fée,SUN,9,MID,11.0,2,False,COV,90
 542,E.Le Fée,SUN,10,MID,8.276,3,True,CHE,87
 542,E.Le Fée,SUN,11,MID,9.0,3,False,AVL,90
+543,Diarra,SUN,16,MID,3.553,2,True,CRY,76
 544,Xhaka,SUN,3,MID,15.0,4,False,BRE,90
 544,Xhaka,SUN,6,MID,8.0,4,True,BHA,90
 544,Xhaka,SUN,9,MID,16.0,2,False,COV,90
@@ -1093,6 +1271,7 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 551,N.Angulo,SUN,6,MID,3.75,4,True,BHA,72
 551,N.Angulo,SUN,9,MID,3.214,2,False,COV,56
 551,N.Angulo,SUN,15,MID,7.105,2,True,NFO,76
+551,N.Angulo,SUN,16,MID,5.0,2,True,CRY,90
 552,Brobbey,SUN,3,FWD,3.0,4,False,BRE,90
 552,Brobbey,SUN,9,FWD,2.0,2,False,COV,90
 552,Brobbey,SUN,10,FWD,6.818,3,True,CHE,66
@@ -1105,32 +1284,38 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 557,Tzolis,ARS,9,MID,6.506,4,False,LIV,83
 557,Tzolis,ARS,10,MID,1.324,3,True,HUL,68
 557,Tzolis,ARS,15,MID,4.444,3,True,BOU,81
+557,Tzolis,ARS,16,MID,4.0,2,True,MUN,90
 558,Schlager,NFO,3,MID,10.0,3,True,TOT,90
 558,Schlager,NFO,6,MID,11.077,2,False,CRY,65
 558,Schlager,NFO,9,MID,8.0,4,False,BRE,45
 558,Schlager,NFO,10,MID,14.0,4,True,MCI,90
 558,Schlager,NFO,11,MID,12.0,3,False,BOU,45
 558,Schlager,NFO,15,MID,7.0,3,False,SUN,90
+558,Schlager,NFO,16,MID,14.026,3,True,EVE,77
 562,Maeda,IPS,3,MID,6.923,4,True,LIV,65
 562,Maeda,IPS,6,MID,4.5,2,True,FUL,80
 562,Maeda,IPS,10,MID,5.625,3,True,BOU,64
 562,Maeda,IPS,11,MID,6.545,3,False,TOT,55
+562,Maeda,IPS,16,MID,7.377,4,False,BHA,61
 565,M.Sangaré,BRE,3,MID,10.0,2,True,SUN,45
 565,M.Sangaré,BRE,6,MID,26.053,3,False,AVL,38
 565,M.Sangaré,BRE,9,MID,14.754,2,True,NFO,61
 565,M.Sangaré,BRE,10,MID,10.862,4,False,BHA,58
 565,M.Sangaré,BRE,15,MID,22.0,2,False,FUL,90
+565,M.Sangaré,BRE,16,MID,5.806,3,True,NEW,62
 566,Silva,BOU,3,DEF,8.0,3,False,NEW,90
 566,Silva,BOU,6,DEF,5.0,4,False,CHE,90
 566,Silva,BOU,9,DEF,9.0,3,True,LEE,90
 566,Silva,BOU,10,DEF,13.0,2,False,IPS,90
 566,Silva,BOU,11,DEF,16.0,2,True,NFO,90
 566,Silva,BOU,15,DEF,12.0,5,False,ARS,90
+566,Silva,BOU,16,DEF,5.0,2,True,COV,90
 569,Gonzalo,FUL,3,FWD,7.0,2,True,CRY,90
 569,Gonzalo,FUL,6,FWD,1.047,2,False,IPS,86
 569,Gonzalo,FUL,9,FWD,0.0,3,False,AVL,86
 569,Gonzalo,FUL,10,FWD,2.769,3,True,NEW,65
 569,Gonzalo,FUL,15,FWD,4.737,3,True,BRE,38
+569,Gonzalo,FUL,16,FWD,6.0,4,False,LEE,45
 570,Palacios,FUL,3,MID,0.0,2,True,CRY,60
 570,Palacios,FUL,15,MID,7.059,3,True,BRE,51
 571,Florentino,IPS,6,MID,13.065,2,True,FUL,62
@@ -1138,9 +1323,11 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 571,Florentino,IPS,10,MID,10.714,3,True,BOU,84
 571,Florentino,IPS,11,MID,21.176,3,False,TOT,34
 571,Florentino,IPS,15,MID,1.034,3,True,NEW,87
+571,Florentino,IPS,16,MID,15.949,4,False,BHA,79
 575,Yirenkyi,COV,6,MID,15.195,3,True,NEW,77
 575,Yirenkyi,COV,9,MID,6.0,2,True,SUN,90
 575,Yirenkyi,COV,10,MID,11.0,3,False,EVE,90
+575,Yirenkyi,COV,16,MID,6.0,3,False,BOU,45
 576,Stroud,HUL,3,MID,2.903,3,True,AVL,62
 576,Stroud,HUL,9,MID,12.203,2,True,IPS,59
 576,Stroud,HUL,10,MID,8.514,5,False,ARS,74
@@ -1151,26 +1338,33 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 579,Araujo,LIV,10,DEF,11.0,2,False,CRY,90
 579,Araujo,LIV,11,DEF,6.429,2,True,MUN,84
 579,Araujo,LIV,15,DEF,12.0,3,True,LEE,90
+579,Araujo,LIV,16,DEF,7.0,3,True,TOT,90
 580,Charles,FUL,3,MID,12.692,2,True,CRY,78
 580,Charles,FUL,6,MID,10.286,2,False,IPS,70
 580,Charles,FUL,9,MID,10.0,3,False,AVL,90
 580,Charles,FUL,10,MID,9.0,3,True,NEW,90
 580,Charles,FUL,11,MID,15.0,5,False,MCI,90
 580,Charles,FUL,15,MID,8.182,3,True,BRE,66
+580,Charles,FUL,16,MID,8.0,4,False,LEE,90
 581,Diomande,NFO,6,DEF,6.0,2,False,CRY,90
 581,Diomande,NFO,15,DEF,7.0,3,False,SUN,90
+581,Diomande,NFO,16,DEF,12.0,3,True,EVE,90
 583,Chavarria,CHE,3,DEF,6.0,5,False,ARS,30
 583,Chavarria,CHE,6,DEF,6.0,3,True,BOU,90
 583,Chavarria,CHE,10,DEF,8.077,3,False,SUN,78
 583,Chavarria,CHE,11,DEF,2.5,3,True,LEE,72
 583,Chavarria,CHE,15,DEF,3.0,5,False,MCI,90
+583,Chavarria,CHE,16,DEF,2.278,3,True,AVL,79
 584,Hamer,COV,15,MID,9.0,3,True,AVL,90
+584,Hamer,COV,16,MID,12.0,3,False,BOU,90
+585,Herrington,HUL,16,DEF,14.0,5,False,MCI,45
 586,Mendy,HUL,3,DEF,12.857,3,True,AVL,70
 586,Mendy,HUL,6,DEF,13.0,3,True,EVE,90
 586,Mendy,HUL,9,DEF,10.0,2,True,IPS,90
 586,Mendy,HUL,10,DEF,13.0,5,False,ARS,90
 586,Mendy,HUL,11,DEF,7.0,4,True,BHA,90
 586,Mendy,HUL,15,DEF,18.0,3,True,TOT,90
+586,Mendy,HUL,16,DEF,10.0,5,False,MCI,90
 588,Khalaili,CRY,3,DEF,10.0,2,False,FUL,90
 588,Khalaili,CRY,6,DEF,4.0,2,True,NFO,90
 588,Khalaili,CRY,9,DEF,18.0,3,False,TOT,30
@@ -1179,17 +1373,20 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 589,Gourna-Douath,HUL,10,MID,11.0,5,False,ARS,90
 589,Gourna-Douath,HUL,11,MID,22.0,4,True,BHA,45
 589,Gourna-Douath,HUL,15,MID,9.0,3,True,TOT,90
+589,Gourna-Douath,HUL,16,MID,11.0,5,False,MCI,90
 591,Enciso,IPS,3,MID,5.0,4,True,LIV,90
 591,Enciso,IPS,6,MID,2.571,2,True,FUL,70
 591,Enciso,IPS,9,MID,6.0,3,False,HUL,90
 591,Enciso,IPS,10,MID,5.0,3,True,BOU,90
 591,Enciso,IPS,11,MID,4.0,3,False,TOT,90
 591,Enciso,IPS,15,MID,2.5,3,True,NEW,72
+591,Enciso,IPS,16,MID,3.418,4,False,BHA,79
 592,Ouattara,IPS,6,DEF,4.0,2,True,FUL,90
 592,Ouattara,IPS,9,DEF,7.0,3,False,HUL,90
 592,Ouattara,IPS,10,DEF,1.0,3,True,BOU,90
 592,Ouattara,IPS,11,DEF,11.455,3,False,TOT,55
 592,Ouattara,IPS,15,DEF,5.0,3,True,NEW,90
+592,Ouattara,IPS,16,DEF,7.0,4,False,BHA,90
 593,Dedić,NEW,3,DEF,1.0,3,True,BOU,90
 593,Dedić,NEW,6,DEF,11.613,2,False,COV,31
 593,Dedić,NEW,9,DEF,5.233,3,True,EVE,86
@@ -1202,6 +1399,7 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 598,Elvedi,LEE,10,DEF,14.0,3,True,TOT,90
 598,Elvedi,LEE,11,DEF,10.0,4,False,CHE,90
 598,Elvedi,LEE,15,DEF,4.0,4,False,LIV,90
+598,Elvedi,LEE,16,DEF,7.0,2,True,FUL,90
 599,Cherif,COV,6,FWD,2.338,3,True,NEW,77
 599,Cherif,COV,11,FWD,0.0,2,True,CRY,45
 601,Williams-Barnett,TOT,11,MID,7.143,2,True,IPS,63
@@ -1212,6 +1410,7 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 613,Ahoka,SUN,10,MID,14.651,3,True,CHE,86
 613,Ahoka,SUN,11,MID,16.0,3,False,AVL,90
 613,Ahoka,SUN,15,MID,14.0,2,True,NFO,90
+613,Ahoka,SUN,16,MID,14.0,2,True,CRY,90
 616,Bouaddi,MCI,9,MID,5.0,4,True,BHA,54
 616,Bouaddi,MCI,11,MID,6.429,2,True,FUL,84
 616,Bouaddi,MCI,15,MID,7.778,3,True,CHE,81
@@ -1231,26 +1430,35 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 627,Barcola,LIV,9,MID,5.0,4,True,ARS,90
 627,Barcola,LIV,10,MID,11.912,2,False,CRY,68
 627,Barcola,LIV,11,MID,8.873,2,True,MUN,71
+627,Barcola,LIV,16,MID,7.159,3,True,TOT,88
 630,Harwood-Bellis,AVL,10,DEF,8.0,3,False,MUN,90
 630,Harwood-Bellis,AVL,11,DEF,5.0,2,True,SUN,90
 630,Harwood-Bellis,AVL,15,DEF,7.0,2,False,COV,90
+630,Harwood-Bellis,AVL,16,DEF,6.0,4,False,CHE,90
 631,Mbaye,AVL,11,MID,3.0,2,True,SUN,30
 631,Mbaye,AVL,15,MID,4.865,2,False,COV,74
 632,Ansah,HUL,15,FWD,7.941,3,True,TOT,34
+632,Ansah,HUL,16,FWD,4.0,5,False,MCI,45
 634,Fernandez-Pardo,NEW,6,FWD,5.0,2,False,COV,90
 634,Fernandez-Pardo,NEW,15,FWD,4.8,2,False,IPS,75
+634,Fernandez-Pardo,NEW,16,FWD,5.921,4,False,BRE,76
+638,Norton-Cuffy,HUL,16,DEF,8.78,5,False,MCI,82
 639,Andrés,BHA,6,MID,7.0,3,False,SUN,90
 639,Andrés,BHA,9,MID,11.429,5,False,MCI,63
 639,Andrés,BHA,10,MID,6.0,3,True,BRE,45
 639,Andrés,BHA,11,MID,6.0,3,False,HUL,90
+639,Andrés,BHA,16,MID,7.0,2,True,IPS,90
 640,Flemming,IPS,10,FWD,5.0,3,True,BOU,36
 640,Flemming,IPS,11,FWD,4.932,3,False,TOT,73
 640,Flemming,IPS,15,FWD,8.0,3,True,NEW,45
+640,Flemming,IPS,16,FWD,2.903,4,False,BHA,62
 641,Bard,LEE,10,DEF,10.0,3,True,TOT,45
 642,Thomas,HUL,6,MID,10.588,3,True,EVE,85
 642,Thomas,HUL,11,MID,6.0,4,True,BHA,45
 642,Thomas,HUL,15,MID,5.294,3,True,TOT,68
+642,Thomas,HUL,16,MID,0.0,5,False,MCI,45
 643,Chilwell,CRY,15,DEF,8.0,2,True,MUN,90
+643,Chilwell,CRY,16,DEF,6.835,3,False,SUN,79
 644,Timber,CRY,6,MID,14.0,2,True,NFO,90
 644,Timber,CRY,10,MID,7.627,4,True,LIV,59
 644,Timber,CRY,11,MID,13.75,2,False,COV,72
@@ -1258,12 +1466,14 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 646,Fofana,SUN,15,MID,5.4,2,True,NFO,50
 647,Osorio,CRY,10,MID,3.0,4,True,LIV,30
 647,Osorio,CRY,15,MID,10.658,2,True,MUN,76
+647,Osorio,CRY,16,MID,6.0,3,False,SUN,45
 649,Maitland-Niles,EVE,6,DEF,4.675,3,False,HUL,77
 650,Affengruber,FUL,6,DEF,11.0,2,False,IPS,90
 650,Affengruber,FUL,9,DEF,18.0,3,False,AVL,90
 650,Affengruber,FUL,10,DEF,9.0,3,True,NEW,90
 650,Affengruber,FUL,11,DEF,12.0,5,False,MCI,90
 650,Affengruber,FUL,15,DEF,18.0,3,True,BRE,90
+650,Affengruber,FUL,16,DEF,8.889,4,False,LEE,81
 655,Gboho,COV,9,MID,5.07,2,True,SUN,71
 655,Gboho,COV,10,MID,3.75,3,False,EVE,72
 655,Gboho,COV,11,MID,9.13,2,True,CRY,69
@@ -1271,3 +1481,5 @@ ID,Player,Team,GW,Pos,DEFCON per90 (period),Opponent FDR,Home,Opponent,Minutes
 656,Mfuni,COV,10,DEF,6.0,3,False,EVE,90
 656,Mfuni,COV,11,DEF,14.0,2,True,CRY,90
 656,Mfuni,COV,15,DEF,9.0,3,True,AVL,90
+656,Mfuni,COV,16,DEF,10.0,3,False,BOU,90
+668,Tutierov,SUN,16,MID,8.71,2,True,CRY,62
